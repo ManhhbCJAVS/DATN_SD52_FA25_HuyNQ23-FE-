@@ -1,0 +1,31 @@
+{
+  "compilerOptions": {
+    "tsBuildInfoFile": "./node_modules/.tmp/tsconfig.app.tsbuildinfo",
+    "target": "ES2020",
+    "useDefineForClassFields": true,
+    "lib": ["ES2020", "DOM", "DOM.Iterable"],
+    "module": "ESNext",
+    "skipLibCheck": true,
+
+    /* Bundler mode */
+    "moduleResolution": "bundler",
+    "allowImportingTsExtensions": true,
+    "isolatedModules": true,
+    "moduleDetection": "force",
+    "noEmit": true,
+    "jsx": "react-jsx",
+
+    /* Linting */
+    "strict": true, // (bật nhiều rule nghiêm ngặt) noImplicitAny, strictNullChecks, ...
+    "noUnusedLocals": true,  // (báo lỗi biến khai báo nhưng không dùng)
+    "noUnusedParameters": true, // (báo lỗi tham số hàm không dùng)
+    "noFallthroughCasesInSwitch": true, // (báo lỗi case switch rơi xuống case tiếp theo)
+    "noUncheckedSideEffectImports": true, // (mới) báo lỗi nếu import side-effect (ví dụ import './styles.css') mà không có declaration phù hợp
+
+    "baseUrl": ".", 
+    "paths": {
+      "@/*": ["./src/*"]
+    }
+  },
+  "include": ["src"]  // (project files) chỉ bao gồm folder src để type-check
+}

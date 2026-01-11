@@ -1,0 +1,61 @@
+# ==============================================
+# 1. FILE HỆ THỐNG & LOG (Rác sinh ra khi chạy)
+# ==============================================
+# Thư mục chứa log lỗi khi chạy npm hoặc yarn
+logs
+*.log
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+pnpm-debug.log*
+lerna-debug.log*
+
+# ==============================================
+# 2. THƯ VIỆN & MÃ NGUỒN ĐÃ BUILD
+# ==============================================
+# Thư mục chứa hàng ngàn file thư viện tải về (RẤT NẶNG -> Bắt buộc chặn)
+node_modules
+
+# Thư mục chứa code đã được đóng gói (Build) ra để chạy production
+# (Máy người khác có thể tự build lại được nên không cần up)
+dist
+dist-ssr
+
+# ==============================================
+# 3. BIẾN MÔI TRƯỜNG (BẢO MẬT CAO)
+# ==============================================
+# Chứa API Key, Mật khẩu DB... (Tuyệt đối không public lên Git)
+.env
+.env.local
+.env.development.local
+.env.test.local
+.env.production.local
+*.local
+
+# ==============================================
+# 4. CẤU HÌNH TRÌNH SOẠN THẢO (IDE)
+# ==============================================
+# File cấu hình riêng của VS Code (trừ file gợi ý extension cho team)
+.vscode/*
+!.vscode/extensions.json
+# File cấu hình của WebStorm, IntelliJ IDEA
+.idea
+# File cấu hình của Visual Studio
+
+# ==============================================
+# 5. FILE RÁC HỆ ĐIỀU HÀNH
+# ==============================================
+# File rác sinh ra trên máy Mac
+.DS_Store
+
+# File rác sinh ra trên máy Windows (Cache ảnh, cài đặt thư mục)
+*.suo
+*.ntvs*
+*.njsproj
+*.sln
+*.sw?
+
+# ==============================================
+# 6. CÁC FILE TẠM CỦA BẠN
+# ==============================================
+danhsach_file.txt

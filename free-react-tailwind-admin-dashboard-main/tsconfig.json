@@ -1,0 +1,7 @@
+{
+  "files": [],
+  "references": [
+    { "path": "./tsconfig.app.json" }, // tham chiếu tsconfig cho App
+    { "path": "./tsconfig.node.json" } // tham chiếu tsconfig cho Node
+  ]
+}
